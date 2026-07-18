@@ -1,0 +1,5 @@
+.agents/
+.claude/
+agent/
+openspec/
+skills-lock.json
